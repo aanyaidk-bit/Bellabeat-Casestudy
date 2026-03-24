@@ -1,0 +1,1 @@
+Bellabeat makes smart wellness devices for women that track health data like activity, sleep, stress, and hydration through its app. This case study analyzes data from 33 users to find behavior patterns and use those insights to improve marketing for the Leaf tracker.
